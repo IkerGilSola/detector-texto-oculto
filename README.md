@@ -1,5 +1,7 @@
 # Detector de texto oculto
 
+👉 **Úsalo aquí: [ikergilsola.github.io/detector-texto-oculto](https://ikergilsola.github.io/detector-texto-oculto/)**
+
 Web que revisa documentos Word (.docx) y PDF y enseña lo que no se ve a simple vista: texto escondido y órdenes ocultas para una IA.
 
 ## Qué detecta
